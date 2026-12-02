@@ -604,7 +604,7 @@ function TournamentAgent(config){
 
 	// Score!
 	var textStyle = new PIXI.TextStyle({
-	    fontFamily: "FuturaHandwritten",
+	    fontFamily: "'Segoe UI', 'Trebuchet MS', Helvetica, Arial, sans-serif",
 	    fontSize: 16,
 	    fill: "#444"
 	});

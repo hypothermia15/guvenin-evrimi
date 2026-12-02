@@ -1,0 +1,12 @@
+# Uyarlama Kaydı — Güvenin Evrimi
+
+- **Özgün çalışma:** [ncase/trust](https://github.com/ncase/trust) (*The Evolution of Trust*, Nicky Case, Temmuz 2017), **CC0 1.0** kamu malı ([`LICENSE`](LICENSE)).
+- **Türkçe uyarlama:** Doç. Dr. Miraç Barış Usta (Ondokuz Mayıs Üniversitesi Tıp Fakültesi, Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları Anabilim Dalı, Aralık 2026). Özgün yazar bu uyarlamayı incelemiş ya da onaylamış değildir.
+- **Canlı yayın:** https://hypothermia15.github.io/guvenin-evrimi/
+
+## Yapılan Değişiklikler
+
+- [`words.html`](words.html): Oyunun tüm `231` metin bloğu (`~3.300` sözcük) tüm `[N]`/`[X]`/`[Y]` yer tutucuları ve HTML etiketleri korunarak TDK uyumlu, akıcı Türkçeye çevrildi; karakter adları (*Kopyacı*, *Hep Hileci*, *Hep İş Birlikçi*, *Kinci*, *Dedektif*, *Kopyacı Yavru*, *Basitçil*, *Rastgele*) tüm sahnelerde tutarlı biçimde kullanıldı.
+- [`index.html`](index.html): `<html lang="tr">`, Türkçe başlık, Open Graph/Twitter paylaşım meta etiketleri, yükleme/ses etiketleri ve alt çubuk uyarlama künyesi eklendi.
+- [`css/slides.css`](css/slides.css) ve [`js/sims/Tournament.js`](js/sims/Tournament.js): Özgün `FuturaHandwritten.ttf` yazı tipinin `ğ, Ğ, ş, Ş, ı, İ` karakterlerini desteklemediği saptandığından hem DOM hem PIXI tuvali Türkçe karakterleri eksiksiz destekleyen sistem yazı tipi yığınına (`Segoe UI`, `Trebuchet MS`, `Helvetica`, `Arial`) geçirildi.
+- [`.nojekyll`](.nojekyll): GitHub Pages statik yayını için eklendi.
