@@ -45,13 +45,15 @@ s{
 }
 
 #translations{
+	box-sizing: border-box;
 	margin: 10px auto;
-    font-size: 10px;
+    font-size: 11px;
     line-height: 19px;
     color: #fff;
     text-align: center;
-    width: 960px;
-    letter-spacing: -0.5px;
+    max-width: calc(100% - 260px);
+    width: 700px;
+    letter-spacing: -0.2px;
 }
 #translations a{
 	color:#dd4040;
