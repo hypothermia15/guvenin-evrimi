@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/guvenin-evrimi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 # Güvenin Evrimi (Türkçe Uyarlama)
 
 Birbirimize neden ve nasıl güvendiğimize, iş birliğinin hangi koşullarda doğup hangi koşullarda çöktüğüne dair etkileşimli oyun kuramı rehberi. Nicky Case'in [*The Evolution of Trust*](https://ncase.me/trust/) (2017) çalışmasının Türkçe uyarlamasıdır.
