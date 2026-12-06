@@ -12,6 +12,6 @@ Birbirimize neden ve nasıl güvendiğimize, iş birliğinin hangi koşullarda d
 
 > **Bilgilendirme notu:** Bu etkileşimli çalışma eğitim ve genel bilgilendirme amaçlıdır. Özgün yazar bu Türkçe uyarlamayı incelemiş ya da onaylamış değildir.
 
-## Kamu Malı (CC0 1.0)
+## Lisans ve Telif
 
-Özgün çalışma [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır ([LICENSE](LICENSE)). Bu Türkçe uyarlama da aynı şekilde CC0 1.0 ile paylaşılmaktadır.
+Özgün İngilizce çalışma [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır; Türkçe çeviri ve uyarlama metinleri © 2026 Doç. Dr. Miraç Barış Usta telif korumasındadır ([LICENSE](LICENSE)).
