@@ -1,19 +1,30 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/guvenin-evrimi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(7 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/guvenin-evrimi/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
-# Güvenin Evrimi (Türkçe Uyarlama)
+# Güvenin Evrimi (Türkçe Eğitim Uyarlaması)
 
-Birbirimize neden ve nasıl güvendiğimize, iş birliğinin hangi koşullarda doğup hangi koşullarda çöktüğüne dair etkileşimli oyun kuramı rehberi. Nicky Case'in [*The Evolution of Trust*](https://ncase.me/trust/) (2017) çalışmasının Türkçe uyarlamasıdır.
+[![Güvenin Evrimi](og-image.jpg)](https://hypothermia15.github.io/guvenin-evrimi/)
 
-- **Canlı rehber:** https://hypothermia15.github.io/guvenin-evrimi/
+Birbirimize neden ve nasıl güvendiğimize, iş birliğinin hangi koşullarda doğup iletişim hataları (gürültü) altında nasıl korunduğuna dair etkileşimli oyun kuramı rehberi. Nicky Case'in [*The Evolution of Trust*](https://ncase.me/trust/) (2017, CC0 1.0 kamu malı) çalışmasının Türkçe uyarlamasıdır.
 
-[![Güvenin Evrimi Önizleme](og-image.jpg)](https://hypothermia15.github.io/guvenin-evrimi/)
-- **Özgün çalışma:** [ncase/trust](https://github.com/ncase/trust) — [Nicky Case](https://ncase.me/)
-- **Türkçe çeviri ve uyarlama:** Doç. Dr. Miraç Barış Usta (Ondokuz Mayıs Üniversitesi Tıp Fakültesi, Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları AD, Aralık 2026)
-- **Değişiklik kaydı:** [UYARLAMA.md](UYARLAMA.md)
+- **Canlı sayfa:** https://hypothermia15.github.io/guvenin-evrimi/
+- **Özgün yazar ve depo:** Nicky Case — [ncase/trust](https://github.com/ncase/trust) (CC0 1.0)
+- **Türkçe uyarlama:** Doç. Dr. Miraç Barış Usta · Değişiklik kaydı: [UYARLAMA.md](UYARLAMA.md) · Atıf: [CITATION.cff](CITATION.cff)
 
-> **Bilgilendirme notu:** Bu etkileşimli çalışma eğitim ve genel bilgilendirme amaçlıdır. Özgün yazar bu Türkçe uyarlamayı incelemiş ya da onaylamış değildir.
+## Özellikler ve İlkeler
 
-## Lisans ve Telif
+- **Özgün simülasyona sadakat:** Yinelemeli Mahkûm İkilemi, turnuva dinamikleri ve kazanç/gürültü kaydırıcıları özgün çalışmayla birebir aynıdır; uyarlayanın bilimsel ve gelişimsel literatür notu alt bardaki **Bilimsel Not (5 DOI)** penceresinde ayrı sunulur.
+- **Veri kaydetmeme & Çevrimdışı PWA:** Hiçbir kişisel veri, çerez veya kullanım izi kaydedilmez; `manifest.webmanifest` ve `sw.js` ile çevrimdışı çalışabilir.
+- **Eğitsel sınır:** Matematiksel ve kavramsal bir oyun kuramı modelidir; klinik ya da psikometrik değerlendirme aracı değildir.
 
-Özgün İngilizce çalışma [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malıdır; Türkçe çeviri ve uyarlama metinleri © 2026 Doç. Dr. Miraç Barış Usta telif korumasındadır ([LICENSE](LICENSE)).
+## Doğrulanmış Bilimsel Kaynaklar (DOI)
+
+1. Axelrod R, Hamilton WD. The evolution of cooperation. *Science*. 1981;211(4489):1390-1396. [doi:10.1126/science.7466396](https://doi.org/10.1126/science.7466396)
+2. Wu J, Axelrod R. How to cope with noise in the iterated prisoner's dilemma. *J Conflict Resolut*. 1995;39(1):183-189. [doi:10.1177/0022002795039001008](https://doi.org/10.1177/0022002795039001008)
+3. Nowak MA. Five rules for the evolution of cooperation. *Science*. 2006;314(5805):1560-1563. [doi:10.1126/science.1133755](https://doi.org/10.1126/science.1133755)
+4. Warneken F, Tomasello M. Altruistic helping in human infants and young chimpanzees. *Science*. 2006;311(5765):1301-1303. [doi:10.1126/science.1121448](https://doi.org/10.1126/science.1121448)
+5. Tomasello M, Vaish A. Origins of human cooperation and morality. *Annu Rev Psychol*. 2013;64:231-255. [doi:10.1146/annurev-psych-113011-143812](https://doi.org/10.1146/annurev-psych-113011-143812)
+
+## Lisans
+
+Özgün eser CC0 1.0 kamu malıdır; Türkçe çeviri ve uyarlama ekleri için bkz. [LICENSE](LICENSE) ve [UYARLAMA.md](UYARLAMA.md).

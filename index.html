@@ -22,7 +22,7 @@ Many thanks again!
 ~ Nicky Case
 
 -->
-<!doctype>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
 
@@ -62,17 +62,24 @@ Many thanks again!
 
   <meta name="robots" content="index, follow, noai, noimageai">
   <meta name="tdm-reservation" content="1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <style>
+    .rehber-hap{position:fixed;top:10px;left:12px;z-index:9990;font:600 13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:7px 12px;border-radius:999px;background:rgba(28,28,28,.86);color:#f5f5f5;border:1px solid rgba(255,255,255,.22);text-decoration:none}
+    .rehber-hap:hover{background:#111;color:#fff}
+    @media (max-width:760px){#footer{height:auto;min-height:60px;padding-bottom:6px}#translations{max-width:calc(100% - 180px);width:auto;font-size:11.5px;line-height:1.45}}
+  </style>
 </head>
 <body>
+	<a class="rehber-hap" href="https://github.com/hypothermia15#rehberler">← Rehberler</a>
 	<div id="preloader">yükleniyor...</div>
-	<div style="display:none" id="main">
+	<div style="display:none" id="main" role="main">
 		<div id="slideshow_container">
 			<div id="slideshow"></div>
 			<div id="scratcher"></div>
 		</div>
 	</div>
 	<div style="display:none" id="footer">
-		<div id="sound" sound="on" class="no-select">
+		<div id="sound" sound="on" class="no-select" role="button" tabindex="0" aria-label="Sesi aç veya kapat">
 			<div id="sound_icon"></div>
 			<div id="sound_on">AÇIK</div>
 			<div id="sound_off">KAPALI</div>
@@ -85,13 +92,32 @@ Many thanks again!
 
 		<div id="translations">
 			Özgün yapım: <a href="https://ncase.me/trust/" target="_blank">Nicky Case</a> (CC0) &nbsp;·&nbsp;
-			Türkçe uyarlama: <a href="https://miracbarisusta.com/rehberler/" target="_blank">Doç. Dr. Miraç Barış Usta</a> (2026) &nbsp;·&nbsp;
+			Türkçe uyarlama: <a href="https://github.com/hypothermia15#rehberler" target="_blank">Doç. Dr. Miraç Barış Usta</a> (2026) &nbsp;·&nbsp;
 			<a href="https://github.com/hypothermia15/guvenin-evrimi/blob/gh-pages/UYARLAMA.md" target="_blank">Uyarlama notları</a> &nbsp;·&nbsp;
-			<a href="https://github.com/ncase/trust#how-to-translate-this-thang" target="_blank">Diğer diller</a>
+			<a href="https://github.com/ncase/trust#how-to-translate-this-thang" target="_blank">Diğer diller</a> &nbsp;·&nbsp; <button type="button" id="ge-kanit-ac" style="background:none;border:0;color:#ff8b8b;font:inherit;cursor:pointer;text-decoration:underline;padding:0">Bilimsel Not (5 DOI)</button>
 		</div>
 
 	</div>
   <script src="telif-koruma.js" data-telif-mod="tam" data-telif-sahip="Doç. Dr. Miraç Barış Usta" defer></script>
+  <script>if("serviceWorker"in navigator&&location.protocol.startsWith("http")){window.addEventListener("load",function(){navigator.serviceWorker.register("./sw.js").catch(function(){});});}</script>
+
+  <div id="ge-kanit-modal" role="dialog" aria-modal="true" aria-labelledby="ge-kanit-baslik" hidden style="position:fixed;inset:0;z-index:10000;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;padding:16px;font:14.5px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1f1f1f">
+    <div style="background:#fbf8f1;max-width:680px;width:100%;max-height:85vh;overflow:auto;border-radius:14px;padding:20px 22px;box-shadow:0 16px 40px rgba(0,0,0,.35)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px">
+        <h2 id="ge-kanit-baslik" style="margin:0;font-size:17px">Uyarlayanın Bilimsel ve Gelişimsel Notu</h2>
+        <button type="button" id="ge-kanit-kapat" aria-label="Notu kapat" style="border:1px solid #ccc;background:#fff;border-radius:8px;padding:4px 10px;cursor:pointer;font-weight:700">✕</button>
+      </div>
+      <p style="margin:0 0 10px;color:#4a4033">Bu simülasyon, yinelemeli Mahkûm İkilemi üzerinden karşılıklılık ve gürültüye (iletişim hatasına) toleransın matematiksel temellerini gösterir; bireysel ya da klinik bir değerlendirme aracı değildir. Gelişim psikolojisi araştırmaları, insan yavrusunda prososyal yardımlaşmanın erken çocuklukta başladığını, akran ilişkilerinde güven ve onarımın ise öngörülebilir sınırlar ve iletişim hatalarını telafi edebilen bağışlayıcı karşılıklılıkla güçlendiğini ortaya koyar:</p>
+      <ol style="margin:0;padding-left:20px;font-size:13.3px;line-height:1.5;color:#2a2117">
+        <li>Axelrod R, Hamilton WD. The evolution of cooperation. <i>Science</i>. 1981;211(4489):1390-1396. <a href="https://doi.org/10.1126/science.7466396" target="_blank" rel="noopener">doi:10.1126/science.7466396</a></li>
+        <li>Wu J, Axelrod R. How to cope with noise in the iterated prisoner's dilemma. <i>J Conflict Resolut</i>. 1995;39(1):183-189. <a href="https://doi.org/10.1177/0022002795039001008" target="_blank" rel="noopener">doi:10.1177/0022002795039001008</a></li>
+        <li>Nowak MA. Five rules for the evolution of cooperation. <i>Science</i>. 2006;314(5805):1560-1563. <a href="https://doi.org/10.1126/science.1133755" target="_blank" rel="noopener">doi:10.1126/science.1133755</a></li>
+        <li>Warneken F, Tomasello M. Altruistic helping in human infants and young chimpanzees. <i>Science</i>. 2006;311(5765):1301-1303. <a href="https://doi.org/10.1126/science.1121448" target="_blank" rel="noopener">doi:10.1126/science.1121448</a></li>
+        <li>Tomasello M, Vaish A. Origins of human cooperation and morality. <i>Annu Rev Psychol</i>. 2013;64:231-255. <a href="https://doi.org/10.1146/annurev-psych-113011-143812" target="_blank" rel="noopener">doi:10.1146/annurev-psych-113011-143812</a></li>
+      </ol>
+    </div>
+  </div>
+  <script>(function(){var m=document.getElementById("ge-kanit-modal"),ac=document.getElementById("ge-kanit-ac"),kp=document.getElementById("ge-kanit-kapat");if(!m||!ac||!kp)return;function goster(v){m.hidden=!v;m.style.display=v?"flex":"none";}ac.onclick=function(){goster(true);};kp.onclick=function(){goster(false);};m.onclick=function(e){if(e.target===m)goster(false);};document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden)goster(false);});})();</script>
 </body>
 </html>
 

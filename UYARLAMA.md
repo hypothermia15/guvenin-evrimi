@@ -10,3 +10,8 @@
 - [`index.html`](index.html): `<html lang="tr">`, Türkçe başlık, Open Graph/Twitter paylaşım meta etiketleri, yükleme/ses etiketleri ve alt çubuk uyarlama künyesi eklendi.
 - [`css/slides.css`](css/slides.css) ve [`js/sims/Tournament.js`](js/sims/Tournament.js): Özgün `FuturaHandwritten.ttf` yazı tipinin `ğ, Ğ, ş, Ş, ı, İ` karakterlerini desteklemediği saptandığından hem DOM hem PIXI tuvali Türkçe karakterleri eksiksiz destekleyen sistem yazı tipi yığınına (`Segoe UI`, `Trebuchet MS`, `Helvetica`, `Arial`) geçirildi.
 - [`.nojekyll`](.nojekyll): GitHub Pages statik yayını için eklendi.
+
+## 7 Aralık 2026 Güncellemesi
+
+- **Çevrimdışı PWA ve Erişilebilirlik:** `manifest.webmanifest`, `sw.js`, standart `<!DOCTYPE html>`, `role="main"`, klavye erişilebilir ses düğmesi, `← Rehberler` bağlantısı ve `CITATION.cff` eklendi.
+- **Ayrı Bilimsel Not (5 DOI):** Özgün slayt metnine dokunulmadan alt bara oyun kuramı ve gelişimsel iş birliği kaynaklarını (`10.1126/science.7466396`, `10.1177/0022002795039001008`, `10.1126/science.1133755`, `10.1126/science.1121448`, `10.1146/annurev-psych-113011-143812`) sunan bağımsız bilgi penceresi eklendi.
