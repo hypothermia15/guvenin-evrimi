@@ -6,6 +6,8 @@
 Birbirimize neden ve nasıl güvendiğimize, iş birliğinin hangi koşullarda doğup hangi koşullarda çöktüğüne dair etkileşimli oyun kuramı rehberi. Nicky Case'in [*The Evolution of Trust*](https://ncase.me/trust/) (2017) çalışmasının Türkçe uyarlamasıdır.
 
 - **Canlı rehber:** https://hypothermia15.github.io/guvenin-evrimi/
+
+[![Güvenin Evrimi Önizleme](og-image.jpg)](https://hypothermia15.github.io/guvenin-evrimi/)
 - **Özgün çalışma:** [ncase/trust](https://github.com/ncase/trust) — [Nicky Case](https://ncase.me/)
 - **Türkçe çeviri ve uyarlama:** Doç. Dr. Miraç Barış Usta (Ondokuz Mayıs Üniversitesi Tıp Fakültesi, Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları AD, Aralık 2026)
 - **Değişiklik kaydı:** [UYARLAMA.md](UYARLAMA.md)
