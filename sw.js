@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'guvenin-evrimi-v3';
+const CACHE = 'guvenin-evrimi-v4';
 const CORE = [
   "./",
   "./index.html",

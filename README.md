@@ -3,7 +3,7 @@
 
 # Güvenin Evrimi (Türkçe Eğitim Uyarlaması)
 
-[![Güvenin Evrimi](og-image.jpg)](https://hypothermia15.github.io/guvenin-evrimi/)
+[![Güvenin Evrimi](og-image.png)](https://hypothermia15.github.io/guvenin-evrimi/)
 
 Birbirimize neden ve nasıl güvendiğimize, iş birliğinin hangi koşullarda doğup iletişim hataları (gürültü) altında nasıl korunduğuna dair etkileşimli oyun kuramı rehberi. Nicky Case'in [*The Evolution of Trust*](https://ncase.me/trust/) (2017, CC0 1.0 kamu malı) çalışmasının Türkçe uyarlamasıdır.
 
