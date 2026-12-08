@@ -1,10 +1,11 @@
 'use strict';
-const CACHE = 'guvenin-evrimi-v2';
+const CACHE = 'guvenin-evrimi-v3';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./favicon.png",
+  "./assets/img/kapak-levha.jpg",
   "./words.html",
   "./css/slides.css?v11",
   "./css/balloon.css?v11"
