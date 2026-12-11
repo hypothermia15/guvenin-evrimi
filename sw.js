@@ -1,9 +1,12 @@
 'use strict';
-const CACHE = 'guvenin-evrimi-v4';
+const CACHE = 'guvenin-evrimi-v5';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
+  "./atlas-bilim.css?v=1",
+  "./atlas-veri.js?v=1",
+  "./atlas-bilim.js?v=1",
   "./favicon.png",
   "./assets/img/kapak-levha.jpg",
   "./words.html",
