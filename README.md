@@ -27,4 +27,4 @@ Birbirimize neden ve nasıl güvendiğimize, iş birliğinin hangi koşullarda d
 
 ## Lisans
 
-Özgün eser CC0 1.0 kamu malıdır; Türkçe çeviri ve uyarlama ekleri için bkz. [LICENSE](LICENSE) ve [UYARLAMA.md](UYARLAMA.md).
+Üst lisans (özgün eser, CC0 1.0 kamu malı) [LICENSE](LICENSE) dosyasında, Türkçe çeviri ve uyarlama eklerinin telif bildirimi [NOTICE.md](NOTICE.md) dosyasındadır; değişiklik dökümü için bkz. [UYARLAMA.md](UYARLAMA.md).
