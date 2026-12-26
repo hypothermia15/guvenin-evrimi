@@ -29,8 +29,8 @@ function Iterated(config){
 	// APP
 	var app = new PIXI.Application(700, 250, {transparent:true, resolution:2});
 	self.app = app;
-	app.view.style.width = 700;
-	app.view.style.height = 250;
+	app.view.style.width = "700px";
+	app.view.style.height = "250px";
 	self.dom.appendChild(app.view);
 
 	// LABELS

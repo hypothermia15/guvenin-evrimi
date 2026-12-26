@@ -105,7 +105,7 @@ SLIDES.push({
 		//////////////////////////
 
 		// Move it
-		o.iterated.dom.style.top = 183;
+		o.iterated.dom.style.top = "183px";
 
 		// Scoreboard!
 		self.add({id:"scoreboard", type:"IteratedScoreboard", x:378, y:85});

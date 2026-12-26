@@ -23,8 +23,8 @@ function Splash(config){
 	
 	// APP
 	var app = new PIXI.Application(width, height, {transparent:true, resolution:2});
-	app.view.style.width = width;
-	app.view.style.height = height;
+	app.view.style.width = width+"px";
+	app.view.style.height = height+"px";
 	self.dom.appendChild(app.view);
 
 	// CONTAINERS

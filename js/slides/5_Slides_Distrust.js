@@ -24,7 +24,7 @@ SLIDES.push({
 		_.resetTournament();
 
 		// Move tournament
-		o.tournament.dom.style.left = 480;
+		o.tournament.dom.style.left = "480px";
 
 		// Words to the side
 		self.add({

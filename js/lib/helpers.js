@@ -53,8 +53,9 @@ var _configText = function(config, dom){
 	if(config.rotation!==undefined) dom.style.transform = "rotate("+config.rotation+"deg)";
 	if(config.align!==undefined) dom.style.textAlign = config.align;
 	if(config.color!==undefined) dom.style.color = config.color;
-	if(config.size!==undefined) dom.style.fontSize = config.size;
-	if(config.width!==undefined) dom.style.width = config.width;
+	// "px" şart: <!DOCTYPE html> ile tarayıcı birimsiz ölçüleri yok sayar
+	if(config.size!==undefined) dom.style.fontSize = config.size+"px";
+	if(config.width!==undefined) dom.style.width = config.width+"px";
 	if(config.lineHeight) dom.style.lineHeight = config.lineHeight+"em";
 }
 

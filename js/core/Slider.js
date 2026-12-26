@@ -47,7 +47,7 @@ function Slider(config){
 		self.value = value;
 
 		// DOM
-		knob.style.left = self.value*config.width-15;
+		knob.style.left = (self.value*config.width-15)+"px";
 
 	};
 	self.setValue = function(value){
@@ -57,7 +57,7 @@ function Slider(config){
 
 		// DOM with param
 		var param = _valueToParam(self.value);
-		knob.style.left = param*(config.width-30);
+		knob.style.left = param*(config.width-30)+"px";
 
 	};
 	if(config.message) listen(self, config.message, self.setValue);
