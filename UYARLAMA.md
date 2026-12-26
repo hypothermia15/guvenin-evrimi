@@ -24,3 +24,6 @@
 - Özgün etkileşimli deneyime dokunmadan izole `atlas-bilim.css`, `atlas-veri.js` ve `atlas-bilim.js` modülü eklendi.
 - Açık / Sepya / Koyu okuma temaları, `A− / Aa / A+` yazı ölçeği, `/` ve `Ctrl+K` anlık arama, 5 gelişimsel/nörobiyolojik derinlik kartı, 3 kurgusal ÇRS eğitim vakası ve **17 PubMed/Crossref doğrulamalı DOI** kütüphanesi bütünleştirildi.
 - `.github/CODEOWNERS`, `.github/copilot-instructions.md` ve otomatik bütünlük doğrulama CI akışı (`.github/workflows/dogrulama.yml`) eklendi.
+
+### 26 Aralık 2026 — Oyun düzeni onarımı
+- 7 Aralık'ta eklenen standart `<!DOCTYPE html>`, özgün kodun birimsiz ölçülerini (`style.width = 700` gibi) geçersiz kılmıştı; başlık küçülmüş, oyun çizimleri iki kat büyümüştü. Dokuz betikteki 16 ölçüye `px` eklendi. Oyun kuralları, metinler ve özgün koordinatlar değişmedi.

@@ -110,8 +110,8 @@ function SandboxUI(config){
 		// DOM
 		var popDOM = document.createElement("div");
 		popDOM.className = "sandbox_pop";
-		popDOM.style.left = x;
-		popDOM.style.top = y;
+		popDOM.style.left = x+"px";
+		popDOM.style.top = y+"px";
 		page.appendChild(popDOM);
 
 		// Message
